@@ -3,8 +3,7 @@
   "recommendations": {
     "mci": {
       "transport": "h3",
-      "opener": "stun",
-      "masque_sni": ""
+      "opener": "stun"
     }
   }
 }
