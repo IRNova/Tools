@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "recommendations": [
+    {"network": "MCI", "name": "MCI", "transport": "h3", "opener": "stun"},
+    {"network": "MCI", "name": "MCI h2", "transport": "h2", "masque_fingerprint": "current", "masque_sni": "chatgpt.com", "ip": "v4"},
+    {"network": "MCI", "name": "MCI ipv6", "transport": "h2", "masque_fingerprint": "current", "masque_sni": "chatgpt.com", "ip": "v6"}
+  ]
+}
