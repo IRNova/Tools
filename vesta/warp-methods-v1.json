@@ -2,8 +2,8 @@
   "version": 1,
   "enabled": true,
   "configs": [
-    "aether://?protocol=masque&transport=h3&opener=stun&ip=v4",
-    "aether://?protocol=masque&transport=h2&sni=chatgpt.com&ip=v4",
-    "aether://?protocol=masque&transport=h2&sni=chatgpt.com&ip=v6"
+    "aether://?protocol=masque&transport=h3&opener=stun&ip=v4&scan=turbo",
+    "aether://?protocol=masque&transport=h2&sni=chatgpt.com&ip=v4&scan=turbo",
+    "aether://?protocol=masque&transport=h2&sni=chatgpt.com&ip=v6&scan=turbo"
   ]
 }
